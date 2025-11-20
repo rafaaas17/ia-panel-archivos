@@ -1,0 +1,4 @@
+python-fasthtml
+fastlite
+uvicorn
+starlette
